@@ -1,0 +1,24 @@
+# Local machine workspace & personal overrides (never commit)
+codex-skill.local.json
+.env
+.env.*
+*.local.json
+
+# Secrets & credentials protection (never commit)
+*api_key*
+*apikey*
+*secret*
+*token*
+*.key
+*.pem
+*.p12
+
+# Logs, caches & temporary outputs
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+__pycache__/
+node_modules/
+out/
+tmp/
