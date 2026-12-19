@@ -2,6 +2,23 @@
 
 All notable changes to this skill will be documented in this file.
 
+## [2.1.0] - 2026-12-19
+
+### Added
+- **Gemini 4 `Helium（氦）` 正式接班**：全面启用 2026-12-18 发布的最新极速主力模型 `Gemini Helium` 替代旧版 `Hydrogen（氢）`，负责看视频（原生 `auto` 模式）、听音频、288 DPI 视觉读 PDF 与并行子代理分片调研（输出省 40%+、速度翻倍）。
+- **`GPT-6.3 Astra` `--effort low` 战术分档**：正式将 `6.3A` 划分为 `low`（轻量精致正经活：单接口、单点精准修 Bug、精致 SVG 图标、简单 Blender 脚本、快审）/ `medium`（标准主力工程）/ `high`~`persistent`（重度攻坚与双旗舰共创）三档，明确 **哪怕 `low` 很省额度也严禁干大输入杂活**。
+- **特种备用与兜底红线**：明确 `gpt-6.1-terra`（\$1/\$5，专打 Computer Use 桌面视觉操控与 6.3A 额度告急保底）与 `gpt-6-luna`（\$0.10/\$0.50，专打 DeepSeek 故障/限流平替与纯 Codex 链路超高频机械结构化轻活）的价格与启用条件。
+- **GitHub Releases 成品 Skill 压缩包分发**：README 新增版本迭代速查表与免 Git 小白直接下载 `.zip` 成品包安装指南。
+
+### Changed
+- **Gemini 4 主力池精简为双核（`Neon` + `Helium`）**：正式停用 `Carbon（碳）` 与旧 `Hydrogen（氢）`，原 Carbon 级超重度架构与长程深度攻坚任务全部改由 **`gpt-6.3-astra`（`--effort high` / `xhigh` / `persistent`）** 接管替代。
+- **DeepSeek 唯一主力再确认**：全链路严格锁定 `group/deepseek-v4.1-flash`（1214 版），专注两段式漏斗摸底与高吞吐偏杂任务，与 `6.3A --effort low` 彻底划清边界。
+
+### Removed
+- 从日常流转中移除 `Gemini 4 Carbon`、`Gemini 4 Hydrogen`；继续在代码白名单层硬拦截 `gpt-6.2-sol`、`gpt-6.2-astra`、`deepseek/deepseek-v4-pro`。
+
+---
+
 ## [2.0.0] - 2026-12-15
 
 ### Added
